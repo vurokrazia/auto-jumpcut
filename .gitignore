@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Archivos de video (no subir videos grandes a git)
+input/*.mp4
+input/*.mov
+input/*.mkv
+input/*.avi
+input/*.webm
+
+output/*.mp4
+output/*.mov
+output/*.mkv
+output/*.avi
+output/*.webm
+
+# Archivos temporales
+temp/*
+!temp/.gitkeep
+
+# Logs (opcional: quitar si quieres subir logs)
+logs/*.json
+logs/*.txt
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Otros
+*.log
+.env
+
+# Claude Code
+.claude/
